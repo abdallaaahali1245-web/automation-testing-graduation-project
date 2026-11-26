@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Suite" parallel="tests" thread-count="3">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.orangehrm.tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="PIM Tests">
+        <classes>
+            <class name="com.orangehrm.tests.PimTests"/>
+        </classes>
+    </test>
+
+    <test name="Admin and UI Tests">
+        <classes>
+            <class name="com.orangehrm.tests.AdminTests"/>
+            <class name="com.orangehrm.tests.UiTests"/>
+        </classes>
+    </test>
+</suite>
